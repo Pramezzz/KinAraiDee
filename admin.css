@@ -1,0 +1,169 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffaf0;
+    color: #333;
+}
+
+.topbar {
+    background: #e2be53;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h2 {
+    margin: 0;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.logout-btn {
+    background: #333;
+    color: white;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 35px auto;
+}
+
+.form-section,
+.list-section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px #0000000c;
+}
+
+.form-section h1 {
+    margin-top: 0;
+    color: #a85b18;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.preview {
+    display: none;
+    width: 220px;
+    max-width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+#saveBtn {
+    background: #e2be53;
+    color: #333;
+}
+
+#cancelEditBtn {
+    background: #ddd;
+}
+
+#status {
+    font-weight: bold;
+}
+
+.food-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.food-item {
+    border: 1px solid #eee;
+    border-radius: 13px;
+    overflow: hidden;
+    background: white;
+}
+
+.food-item img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 14px;
+}
+
+.food-info h3 {
+    margin: 0 0 8px;
+}
+
+.food-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+.food-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.edit-btn {
+    background: #e2be53;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .topbar {
+        padding: 15px;
+    }
+
+    .form-section,
+    .list-section {
+        padding: 17px;
+    }
+}
