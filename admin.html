@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | KinAraiDee</title>
+    <link rel="icon" type="image/png" href="food/ic0n.jpg">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<nav>
+    <a href="index.html" class="logo">
+        KinAraiDee
+    </a>
+    <div class="hamburger"
+        id="hamburger"
+        onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <div class="menu-nav" id="mobileMenu">
+
+        <a href="index.html">Home</a>
+
+        <a href="menu_search.html" onclick="return requireLoginNav(event)">
+            Menu Search
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+        <a href="admin.html">
+            dashboard
+        </a>
+
+        <a href="login.html"
+           id="loginLink">
+           Login
+        </a>
+        
+
+        <span id="userBox"></span>
+
+        <a href="#"
+           id="logoutLink"
+           onclick="logout()"
+           style="display:none;">
+           Logout
+        </a>
+    </div>
+</nav>
+</div>
+</div>
+</nav>
+<main class="container">
+
+    <section class="form-section">
+        <h1 id="formTitle">เพิ่มเมนูอาหาร</h1>
+        <p>จัดการรายการอาหารของ KinAraiDee</p>
+
+        <form id="foodForm">
+
+            <label>รูปภาพอาหาร</label>
+            <input
+                type="file"
+                id="foodImage"
+                accept="image/png,image/jpeg,image/webp"
+            >
+
+            <img id="imagePreview" class="preview" alt="ตัวอย่างรูปอาหาร">
+
+            <label>ชื่ออาหาร</label>
+            <input type="text" id="foodName" required
+                   placeholder="เช่น ข้าวกะเพราหมู">
+
+            <label>ประเทศ</label>
+            <input type="text" id="foodCountry" required
+                   placeholder="เช่น ไทย">
+
+            <label>หมวดหมู่</label>
+            <select id="foodCategory" required>
+                <option value="">เลือกหมวดหมู่</option>
+                <option value="อาหารจานเดียว">อาหารจานเดียว</option>
+                <option value="เส้น">เส้น</option>
+                <option value="อาหารคลีน">อาหารคลีน</option>
+                <option value="ของหวาน">ของหวาน</option>
+                <option value="เครื่องดื่ม">เครื่องดื่ม</option>
+            </select>
+
+            <label>วัตถุดิบ</label>
+            <textarea id="foodIngredients" required
+                placeholder="หมู, กะเพรา, กระเทียม"></textarea>
+
+            <label>วิธีทำ</label>
+            <textarea id="foodRecipe"
+                placeholder="อธิบายวิธีทำอาหาร"></textarea>
+
+            <div class="form-actions">
+                <button type="submit" id="saveBtn">＋ บันทึกเมนู</button>
+                <button type="button" id="cancelEditBtn" hidden>
+                    ยกเลิกการแก้ไข
+                </button>
+            </div>
+
+            <p id="status"></p>
+        </form>
+    </section>
+
+    <section class="list-section">
+        <h2>รายการอาหารทั้งหมด</h2>
+        <div id="foodList" class="food-list">
+            กำลังโหลดข้อมูล...
+        </div>
+    </section>
+
+</main>
+
+<script type="module" src="admin.js"></script>
+        <script src="script.js"></script>
+
+</body>
+</html>
